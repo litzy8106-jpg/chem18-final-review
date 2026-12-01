@@ -101,6 +101,11 @@ input[type=text],select{max-width:100%;font:inherit;padding:.45rem .6rem;border-
 fieldset.q{border:1px solid var(--line)}fieldset.q legend{padding:0 .3rem}
 @media print{body.print-elq header,body.print-elq .no-print,body.print-elq footer{display:none!important}body.print-elq .page{display:none!important}body.print-elq #practice{display:block!important}body.print-elq #practice>*:not([data-pv=elq]){display:none!important}body.print-elq #elqSetup{display:none!important}}
 @media(max-width:640px){.bar{flex-wrap:nowrap;overflow-x:auto;gap:.35rem}.bar nav{flex-wrap:nowrap}.brand{font-size:.9rem;white-space:nowrap}.bar .btn,nav button{padding:.35rem .6rem;white-space:nowrap}}
+.why-line{border-left:4px solid var(--acc2);padding:.3rem .8rem;margin:.4rem 0 1.4rem;background:var(--code);border-radius:0 8px 8px 0}
+h4{font-size:1.02rem;margin:1.3rem 0 .3rem}
+tr.diff th::before{content:"◆ ";color:var(--acc2)}tr.diff td{background:var(--hl)}
+.chip-hl{background:var(--acc2);color:var(--bg);border-color:var(--acc2);font-weight:700}
+.cmp-call{border-left:5px solid var(--acc2)}
 footer{max-width:1000px;margin:2rem auto;padding:1rem;color:var(--mute);font-size:.9rem}
 @media print{header,nav,.no-print{display:none}section.page{display:block}}
 </style>
@@ -247,7 +252,8 @@ Kd = 1/Kf     β_n = K1·K2·…·Kn</div>
 </g></svg>
 </div>
 
-<nav class="toc card no-print" aria-label="Learn sections"><strong>Jump to:</strong> <button class="btn chip" data-jump="s1">1. Redox, half-reactions and galvanic cells</button> <button class="btn chip" data-jump="s2">2. Standard reduction potentials and E°cell</button> <button class="btn chip" data-jump="s2b">3. Balancing redox equations</button> <button class="btn chip" data-jump="s3">4. Spontaneity</button> <button class="btn chip" data-jump="s4">5. Non-standard conditions</button> <button class="btn chip" data-jump="s5">6. Complex formation shifts E°</button> <button class="btn chip" data-jump="s6">7. Electrolysis and Faraday's law</button> <button class="btn chip" data-jump="s6b">8. Batteries, fuel cells and corrosion</button> <button class="btn chip" data-jump="s6c">9. More electrochemistry</button> <button class="btn chip" data-jump="s7">10. Coordination compounds</button> <button class="btn chip" data-jump="s7b">11. Werner's theory</button> <button class="btn chip" data-jump="s7c">12. Formation constants and the chelate effect, in numbers</button> <button class="btn chip" data-jump="s7d">13. The 18-electron rule</button> <button class="btn chip" data-jump="s8">14. Naming and writing formulas</button> <button class="btn chip" data-jump="s9">15. Isomerism</button> <button class="btn chip" data-jump="s9b">16. Counting isomers</button> <button class="btn chip" data-jump="s10">17. Bonding</button> <button class="btn chip" data-jump="s10b">18. VBT step by step</button> <button class="btn chip" data-jump="s11">19. Crystal field theory</button> <button class="btn chip" data-jump="s11b">20. Going deeper in CFT</button> <button class="btn chip" data-jump="s11c">21. Color, light and magnetism</button> <button class="btn chip" data-jump="s13">22. From your UVLe quiz</button> <button class="btn chip" data-jump="s12">23. Comparative analysis</button> <button class="btn chip" data-jump="s-traps">Exam traps to watch</button> <button class="btn chip" data-jump="s-faq">Questions you asked</button></nav>
+<nav class="toc card no-print" aria-label="Learn sections"><strong>Jump to:</strong> <button class="btn chip" data-jump="s1">1. Redox, half-reactions and galvanic cells</button> <button class="btn chip" data-jump="s2">2. Standard reduction potentials and E°cell</button> <button class="btn chip" data-jump="s2b">3. Balancing redox equations</button> <button class="btn chip" data-jump="s3">4. Spontaneity</button> <button class="btn chip" data-jump="s4">5. Non-standard conditions</button> <button class="btn chip" data-jump="s5">6. Complex formation shifts E°</button> <button class="btn chip" data-jump="s6">7. Electrolysis and Faraday's law</button> <button class="btn chip" data-jump="s6b">8. Batteries, fuel cells and corrosion</button> <button class="btn chip" data-jump="s6c">9. More electrochemistry</button> <button class="btn chip" data-jump="s7">10. Coordination compounds</button> <button class="btn chip" data-jump="s7b">11. Werner's theory</button> <button class="btn chip" data-jump="s7c">12. Formation constants and the chelate effect, in numbers</button> <button class="btn chip" data-jump="s7d">13. The 18-electron rule</button> <button class="btn chip" data-jump="s8">14. Naming and writing formulas</button> <button class="btn chip" data-jump="s9">15. Isomerism</button> <button class="btn chip" data-jump="s9b">16. Counting isomers</button> <button class="btn chip" data-jump="s10">17. Bonding</button> <button class="btn chip" data-jump="s10b">18. VBT step by step</button> <button class="btn chip" data-jump="s11">19. Crystal field theory</button> <button class="btn chip" data-jump="s11b">20. Going deeper in CFT</button> <button class="btn chip" data-jump="s11c">21. Color, light and magnetism</button> <button class="btn chip" data-jump="s13">22. From your UVLe quiz</button> <button class="btn chip chip-hl" data-jump="s12">23. Comparative analysis</button> <button class="btn chip" data-jump="s-traps">Exam traps to watch</button> <button class="btn chip" data-jump="s-faq">Questions you asked</button></nav>
+<div class="card cmp-call no-print"><strong>Comparative analysis</strong>: 34 side-by-side comparisons (galvanic vs electrolytic, VBT vs CFT, inner vs outer orbital, geometric vs optical…), a compare-any-two-complexes tool, and 12 exam-style "compare and explain" prompts with model answers. <button class="btn primary chip" data-jump="s12">Open Section 23 →</button></div>
 <h2 id="s1">1. Redox, half-reactions and galvanic cells</h2>
 <div class="note conn"><strong>Connects to:</strong> oxidation numbers from Chem 17, and BIO cellular respiration. The electron transport chain is a redox ladder: electrons flow from NADH (very negative E°) down through cytochromes (Fe³⁺/Fe²⁺ couples) to O₂ (very positive E°), and the energy released at each step pumps H⁺. A galvanic cell is the same thing with a wire instead of proteins.</div>
 <div class="what"><div class="lbl">What it is</div>
@@ -682,21 +688,266 @@ E per photon = hc/λ = (6.626×10⁻³⁴)(2.998×10⁸)/(500×10⁻⁹) = 3.97 
 <li><strong>Which gives Cl⁻ in water?</strong> Only ions <em>outside</em> the brackets dissociate. Pentaamminebromocobalt(III) chloride, [Co(NH₃)₅Br]Cl₂, releases Cl⁻. Pentaamminechlorocobalt(III) bromide, [Co(NH₃)₅Cl]Br₂, releases Br⁻; its Cl stays bonded to Co. Adding AgNO₃ is the classic test: only free Cl⁻ precipitates as AgCl.</li></ul>
 <p class="note">Your quiz screen showed the complex names with "(II)". By charge balance, [Co(NH₃)₅Br]Cl₂ is cobalt(III). The answer key reasoning doesn't change.</p>
 
-<h2 id="s12">23. Comparative analysis: things the exam loves to contrast</h2>
-<div class="tw"><table><thead><tr><th></th><th>Galvanic (voltaic) cell</th><th>Electrolytic cell</th></tr></thead><tbody>
-<tr><td>Energy</td><td>chemical → electrical</td><td>electrical → chemical</td></tr>
-<tr><td>ΔG, E</td><td>ΔG &lt; 0, E &gt; 0</td><td>ΔG &gt; 0, E &lt; 0 (needs applied V)</td></tr>
-<tr><td>Anode sign</td><td>negative</td><td>positive</td></tr>
-<tr><td>Cathode sign</td><td>positive</td><td>negative</td></tr>
-<tr><td>Example</td><td>batteries, Daniell cell</td><td>electroplating, Cu refining, H₂O splitting</td></tr></tbody></table></div>
-<div class="tw"><table><thead><tr><th></th><th>Valence bond theory</th><th>Crystal field theory</th></tr></thead><tbody>
-<tr><td>Bond picture</td><td>covalent: lone pair → hybrid orbital</td><td>electrostatic: ligands as point charges</td></tr>
-<tr><td>Explains</td><td>geometry, magnetism (sort of)</td><td>color, magnetism, high/low spin, stability trends</td></tr>
-<tr><td>Fails at</td><td>color; why ligands differ</td><td>covalent character; why CO is strong-field (needs ligand field/MO theory)</td></tr></tbody></table></div>
+<h2 id="s12">23. Comparative analysis: every side-by-side in one place</h2>
+<p>Comparison questions ("Distinguish…", "How does X differ from Y, and why?") reward three moves: <strong>state the difference</strong>, <strong>name the underlying cause</strong>, and <strong>give one example of each</strong>. Every table below ends with that cause in a <em>Why they differ</em> line. There's also a tool that builds a comparison for any two complexes you choose, and practice prompts with model answers.</p>
+<div class="row no-print" style="margin:.4rem 0 1rem"><strong>Jump to:</strong>
+<button class="btn chip" data-jump="cmp-e">Electrochemistry (12)</button>
+<button class="btn chip" data-jump="cmp-c">Coordination (16)</button>
+<button class="btn chip" data-jump="cmp-pairs">Complex vs complex (6)</button>
+<button class="btn chip" data-jump="cmp-tool">Compare-any-two tool</button>
+<button class="btn chip" data-jump="cmp-write">Compare-and-explain practice</button></div>
+
+<h3 id="cmp-e" tabindex="-1">A. Electrochemistry</h3>
+
+<h4>A1. Galvanic (voltaic) cell vs electrolytic cell</h4>
+<div class="tw"><table><thead><tr><th></th><th>Galvanic</th><th>Electrolytic</th></tr></thead><tbody>
+<tr><th>Energy conversion</th><td>chemical → electrical</td><td>electrical → chemical</td></tr>
+<tr><th>Spontaneity</th><td>spontaneous: ΔG &lt; 0, E &gt; 0</td><td>non-spontaneous: ΔG &gt; 0, needs applied voltage &gt; |E|</td></tr>
+<tr><th>Anode</th><td>oxidation, <strong>negative</strong></td><td>oxidation, <strong>positive</strong></td></tr>
+<tr><th>Cathode</th><td>reduction, <strong>positive</strong></td><td>reduction, <strong>negative</strong></td></tr>
+<tr><th>Who decides polarity</th><td>the chemistry (which metal gives up electrons)</td><td>the external power supply</td></tr>
+<tr><th>Usually needs</th><td>two compartments + salt bridge</td><td>often one container</td></tr>
+<tr><th>Examples</th><td>Daniell cell, dry cell, discharging car battery</td><td>electroplating, Cu refining, recharging a battery, water splitting</td></tr>
+</tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> it's the same redox chemistry run in opposite directions. Downhill (ΔG &lt; 0) the reaction pushes electrons out and does work; uphill, you push electrons in. Anode = oxidation and cathode = reduction never change; only the signs do, because in electrolysis the battery pulls electrons out of the anode and forces them onto the cathode.</p>
+
+<h4>A2. Anode vs cathode</h4>
+<div class="tw"><table><thead><tr><th></th><th>Anode</th><th>Cathode</th></tr></thead><tbody>
+<tr><th>Half-reaction</th><td>oxidation (loses e⁻)</td><td>reduction (gains e⁻)</td></tr>
+<tr><th>Electrons</th><td>leave through the wire</td><td>arrive through the wire</td></tr>
+<tr><th>Ions from salt bridge</th><td>anions move toward it</td><td>cations move toward it</td></tr>
+<tr><th>Metal electrode mass</th><td>often decreases (metal dissolves)</td><td>often increases (metal plates out)</td></tr>
+<tr><th>In line notation</th><td>written on the left</td><td>written on the right</td></tr>
+<tr><th>E° in E°cell = E°cat − E°an</th><td>the lower reduction potential</td><td>the higher reduction potential</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> anions drift to the anode because oxidation keeps adding positive ions there (Zn → Zn²⁺), and they balance that charge. Cations drift to the cathode to replace the positive ions being removed (Cu²⁺ → Cu).</p>
+
+<h4>A3. Oxidizing agent vs reducing agent</h4>
+<div class="tw"><table><thead><tr><th></th><th>Oxidizing agent</th><th>Reducing agent</th></tr></thead><tbody>
+<tr><th>What it does</th><td>causes oxidation by taking electrons</td><td>causes reduction by giving electrons</td></tr>
+<tr><th>What happens to it</th><td>is <strong>reduced</strong>; oxidation number goes down</td><td>is <strong>oxidized</strong>; oxidation number goes up</td></tr>
+<tr><th>Where in the E° table</th><td>left side, <strong>top</strong> (high E°)</td><td>right side, <strong>bottom</strong> (low E°)</td></tr>
+<tr><th>Strongest common</th><td>F₂ (+2.87 V), S₂O₈²⁻, MnO₄⁻/H⁺</td><td>Li (−3.04 V), K, Na, Mg</td></tr>
+<tr><th>Problem-set examples</th><td>MnO₄⁻ (Problem 6), Ag⁺ (9), Ce⁴⁺ (4)</td><td>H₂ (6), Sn²⁺ (9), Zn (1, 8)</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> they are partners. A species that holds electrons tightly (high E°) pulls them off one that holds them loosely (low E°). The strong oxidizing agent's partner (F⁻) is a very weak reducing agent, just as a strong acid's conjugate base is weak.</p>
+
+<h4>A4. E° vs E</h4>
+<div class="tw"><table><thead><tr><th></th><th>E° (standard)</th><th>E (actual)</th></tr></thead><tbody>
+<tr><th>Conditions</th><td>1 M solutes, 1 atm gases, pure solids/liquids (usually 25 °C)</td><td>any concentrations, pressures, temperature</td></tr>
+<tr><th>Found from</th><td>table: E°cat − E°an</td><td>Nernst: E = E° − (RT/nF) ln Q</td></tr>
+<tr><th>Changes during operation?</th><td>no (a constant)</td><td>yes: falls as Q rises, reaching 0 at equilibrium</td></tr>
+<tr><th>Relates to</th><td>ΔG° and K</td><td>ΔG (and Q)</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> E° describes one fixed reference state. E includes how far the mixture has already moved toward products (the log Q term). E = E° only when Q = 1.</p>
+
+<h4>A5. E°, ΔG° and K: three views of one quantity</h4>
+<div class="tw"><table><thead><tr><th></th><th>E°cell</th><th>ΔG°</th><th>K</th></tr></thead><tbody>
+<tr><th>Units</th><td>V (J/C)</td><td>J or kJ (per mol of reaction)</td><td>none</td></tr>
+<tr><th>Extensive or intensive?</th><td>intensive: doesn't change if you multiply the equation</td><td>extensive: doubles if you double the equation</td><td>squared if you double the equation</td></tr>
+<tr><th>Spontaneous when</th><td>&gt; 0</td><td>&lt; 0</td><td>&gt; 1</td></tr>
+<tr><th>Link</th><td colspan="3">ΔG° = −nFE° = −RT ln K, and E° = (0.0592/n) log K at 25 °C</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> ΔG° is total energy; E° is energy per coulomb, so dividing by the charge (nF) removes the dependence on how much reaction you wrote. K grows exponentially with −ΔG°: each extra 5.7 kJ/mol at 25 °C multiplies K by 10.</p>
+
+<h4>A6. Q vs K</h4>
+<div class="tw"><table><thead><tr><th></th><th>Q</th><th>K</th></tr></thead><tbody>
+<tr><th>Concentrations used</th><td>any moment (current)</td><td>at equilibrium only</td></tr>
+<tr><th>Value</th><td>changes as the reaction runs</td><td>constant at a given T</td></tr>
+<tr><th>Q &lt; K</th><td colspan="2">reaction runs forward; E &gt; 0</td></tr>
+<tr><th>Q = K</th><td colspan="2">equilibrium; E = 0 (dead battery)</td></tr>
+<tr><th>Q &gt; K</th><td colspan="2">reaction runs in reverse; E &lt; 0</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> Q is the same expression as K, evaluated now. Comparing them tells you which way the system still has to move, exactly as in your chemical equilibrium unit.</p>
+
+<h4>A7. Ordinary galvanic cell vs concentration cell</h4>
+<div class="tw"><table><thead><tr><th></th><th>Ordinary cell</th><th>Concentration cell</th></tr></thead><tbody>
+<tr><th>Electrodes</th><td>two different couples (Zn/Zn²⁺ and Cu/Cu²⁺)</td><td>the same couple on both sides</td></tr>
+<tr><th>E°</th><td>nonzero</td><td><strong>0</strong></td></tr>
+<tr><th>Source of voltage</th><td>difference in E° (plus the concentration terms)</td><td>only the concentration difference</td></tr>
+<tr><th>Formula</th><td>E = E° − (0.0592/n) log Q</td><td>E = (0.0592/n) log(c<sub>conc</sub>/c<sub>dil</sub>)</td></tr>
+<tr><th>Anode</th><td>the lower-E° couple</td><td>the <strong>dilute</strong> side</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> with identical chemistry on both sides, the only "downhill" is entropy: the system tries to equalize concentrations. Oxidation adds ions to the dilute side and reduction removes them from the concentrated side. Nerve-cell membrane potentials work the same way (K⁺ and Na⁺ gradients).</p>
+
+<h4>A8. Molten vs aqueous electrolysis (NaCl)</h4>
+<div class="tw"><table><thead><tr><th></th><th>Molten NaCl</th><th>Aqueous NaCl (brine)</th></tr></thead><tbody>
+<tr><th>Species available</th><td>Na⁺, Cl⁻ only</td><td>Na⁺, Cl⁻, H₂O</td></tr>
+<tr><th>Cathode</th><td>Na(l)</td><td>H₂ + OH⁻ (water reduced: −0.83 V vs −2.71 V for Na⁺)</td></tr>
+<tr><th>Anode</th><td>Cl₂</td><td>Cl₂ when concentrated (O₂ overpotential); O₂ when dilute</td></tr>
+<tr><th>Use</th><td>making sodium metal</td><td>chlor-alkali process: NaOH and Cl₂ (water disinfection)</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> in water, a cheaper electron acceptor (H₂O) is present. The reduction with the higher (less negative) E° wins at the cathode.</p>
+
+<h4>A9. Primary battery vs secondary battery vs fuel cell</h4>
+<div class="tw"><table><thead><tr><th></th><th>Primary</th><th>Secondary (rechargeable)</th><th>Fuel cell</th></tr></thead><tbody>
+<tr><th>Rechargeable?</th><td>no</td><td>yes (recharging = electrolysis)</td><td>not needed: reactants fed continuously</td></tr>
+<tr><th>Example</th><td>dry cell, alkaline cell</td><td>lead storage (jeepney/car), Li-ion (phones)</td><td>H₂–O₂ (1.23 V)</td></tr>
+<tr><th>Ends when</th><td>reactants are used up</td><td>reactants are used up, until recharged</td><td>fuel supply stops</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> a reaction is rechargeable only if its products stay on the electrodes (PbSO₄ sticks to both plates), so pushing current backward can rebuild the reactants.</p>
+
+<h4>A10. Ways to stop corrosion</h4>
+<div class="tw"><table><thead><tr><th>Method</th><th>How it works</th><th>If scratched?</th></tr></thead><tbody>
+<tr><td>Paint / coating</td><td>barrier: keeps O₂ and water out</td><td>rust starts at the scratch</td></tr>
+<tr><td>Galvanizing (Zn coat, yero)</td><td>barrier <strong>and</strong> sacrificial: Zn (−0.76) oxidizes before Fe (−0.44)</td><td>still protected</td></tr>
+<tr><td>Tin plating (cans)</td><td>barrier only; Sn (−0.14) is above Fe</td><td>rusts <strong>faster</strong>: Fe becomes the anode</td></tr>
+<tr><td>Sacrificial anode (Mg/Zn block)</td><td>a more active metal wired to the iron is oxidized instead</td><td>not applicable; the block is replaced periodically</td></tr>
+<tr><td>Alloying (stainless steel)</td><td>Cr forms a self-healing oxide layer</td><td>the layer reforms</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> what matters is which metal ends up as the anode. A coating metal below Fe in the E° table protects it even when scratched; one above Fe makes the iron the anode.</p>
+
+<h4>A11. Active vs inert electrode</h4>
+<div class="tw"><table><thead><tr><th></th><th>Active</th><th>Inert (Pt, graphite)</th></tr></thead><tbody>
+<tr><th>Takes part in the reaction?</th><td>yes (Zn → Zn²⁺)</td><td>no; only conducts electrons</td></tr>
+<tr><th>Needed when</th><td>the couple includes a metal</td><td>both species are ions or gases (Fe³⁺/Fe²⁺, H⁺/H₂, MnO₄⁻/Mn²⁺)</td></tr>
+<tr><th>Problem set</th><td>Zn, Cu, Ag (Problems 1, 8, 9)</td><td>Pt in Problems 6, 7, 9</td></tr></tbody></table></div>
+
+<h4>A12. Free ion vs complexed ion as an oxidizing agent</h4>
+<div class="tw"><table><thead><tr><th></th><th>Ag⁺ + e⁻ → Ag</th><th>Ag(NH₃)₂⁺ + e⁻ → Ag + 2NH₃</th></tr></thead><tbody>
+<tr><th>E°</th><td>+0.80 V</td><td>+0.37 V (Problem 10)</td></tr>
+<tr><th>Oxidizing strength</th><td>stronger</td><td>weaker</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> NH₃ lowers Ag⁺'s energy (Kf ≈ 10⁷), so there's less driving force to take an electron. The more stable the complex, the lower the E°. This is the bridge between the two halves of the course.</p>
+
+<h3 id="cmp-c" tabindex="-1">B. Coordination compounds</h3>
+
+<h4>B1. Ligand vs counter-ion</h4>
+<div class="tw"><table><thead><tr><th></th><th>Ligand</th><th>Counter-ion</th></tr></thead><tbody>
+<tr><th>Location</th><td>inside the brackets</td><td>outside the brackets</td></tr>
+<tr><th>Bond to metal</th><td>coordinate covalent</td><td>none (ionic attraction to the whole complex)</td></tr>
+<tr><th>In water</th><td>stays attached</td><td>dissociates; can be precipitated (Cl⁻ + Ag⁺ → AgCl)</td></tr>
+<tr><th>Affects color, Δ, magnetism?</th><td>yes</td><td>no</td></tr>
+<tr><th>Example in [Co(NH₃)₅Cl]Cl₂</th><td>5 NH₃ and 1 Cl</td><td>2 Cl⁻</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> only species that donate an electron pair directly to the metal touch its d orbitals. That's why the same Cl can be "inside" (no AgCl) or "outside" (AgCl forms) in Werner's experiments.</p>
+
+<h4>B2. Monodentate vs polydentate (chelating) vs ambidentate</h4>
+<div class="tw"><table><thead><tr><th></th><th>Monodentate</th><th>Polydentate / chelating</th><th>Ambidentate</th></tr></thead><tbody>
+<tr><th>Donor atoms used at once</th><td>1</td><td>2 or more, to the same metal</td><td>1, but it can be either of two atoms</td></tr>
+<tr><th>Examples</th><td>NH₃, H₂O, Cl⁻, CN⁻, CO</td><td>en (2), C₂O₄²⁻ (2), EDTA⁴⁻ (6)</td><td>NO₂⁻ (N or O), SCN⁻ (S or N)</td></tr>
+<tr><th>Gives rise to</th><td>CN = number of ligands</td><td>CN &gt; number of ligands; chelate effect; optical isomers</td><td>linkage isomers</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> it depends on how many lone pairs a ligand has and whether they're positioned to reach the same metal. In en the two N atoms are separated by a two-carbon chain, the right length to form a stable 5-membered ring.</p>
+
+<h4>B3. Coordination number vs oxidation number</h4>
+<div class="tw"><table><thead><tr><th></th><th>Coordination number</th><th>Oxidation number</th></tr></thead><tbody>
+<tr><th>Counts</th><td>donor atoms bonded to the metal</td><td>charge the metal would have if all ligands left with their electron pairs</td></tr>
+<tr><th>Werner's term</th><td>secondary valence</td><td>primary valence</td></tr>
+<tr><th>Typical values</th><td>2, 4, 6</td><td>0 to +4 in most complexes</td></tr>
+<tr><th>[Co(en)₂Cl₂]Cl</th><td>6</td><td>+3</td></tr>
+<tr><th>[Ag(NH₃)₂]⁺</th><td>2</td><td>+1</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> one counts bonds, the other counts charge. Neutral ligands (NH₃, en) raise the CN without changing the oxidation number.</p>
+
+<h4>B4. Inner-orbital vs outer-orbital complexes (VBT)</h4>
+<div class="tw"><table><thead><tr><th></th><th>Inner orbital (d²sp³)</th><th>Outer orbital (sp³d²)</th></tr></thead><tbody>
+<tr><th>d orbitals used</th><td>(n−1)d, e.g. 3d</td><td>nd, e.g. 4d</td></tr>
+<tr><th>Spin</th><td>low spin (electrons forced to pair)</td><td>high spin</td></tr>
+<tr><th>Bonds</th><td>shorter, stronger; slow ligand exchange</td><td>longer, weaker; often fast ligand exchange</td></tr>
+<tr><th>Needs</th><td>2 empty (n−1)d orbitals; strong ligand</td><td>nothing special</td></tr>
+<tr><th>Examples</th><td>[Co(NH₃)₆]³⁺, [Fe(CN)₆]⁴⁻, [Fe(CN)₆]³⁻</td><td>[CoF₆]³⁻, [Fe(H₂O)₆]³⁺, [Ni(NH₃)₆]²⁺</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> 3d is closer to the nucleus and lower in energy, so ligand pairs in 3d-containing hybrids are held more tightly. That gain must pay for pairing; only strong ligands make it pay. A d⁸ ion can never free two 3d orbitals, so it's always outer orbital when octahedral.</p>
+
+<h4>B5. Valence bond theory vs crystal field theory</h4>
+<div class="tw"><table><thead><tr><th></th><th>VBT</th><th>CFT</th></tr></thead><tbody>
+<tr><th>Picture of the bond</th><td>covalent: lone pair → empty hybrid orbital</td><td>electrostatic: ligands as point negative charges</td></tr>
+<tr><th>Key quantity</th><td>which orbitals are empty → hybridization</td><td>splitting Δ vs pairing energy P</td></tr>
+<tr><th>Explains well</th><td>geometry; magnetism once the spin is known</td><td>color, magnetism, spin state, stability trends (CFSE)</td></tr>
+<tr><th>Fails at</th><td>color; why ligands differ in strength; predicts spin only after the fact</td><td>covalency; why neutral CO beats anionic I⁻ (needs π-bonding / ligand field theory)</td></tr>
+<tr><th>Same idea, two names</th><td>inner orbital / outer orbital</td><td>low spin / high spin</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> they start from opposite assumptions (sharing vs repulsion). Ligand field theory, which uses molecular orbitals, combines the strengths of both.</p>
+
+<h4>B6. Octahedral vs tetrahedral vs square planar</h4>
+<div class="tw"><table><thead><tr><th></th><th>Octahedral</th><th>Tetrahedral</th><th>Square planar</th></tr></thead><tbody>
+<tr><th>CN</th><td>6</td><td>4</td><td>4</td></tr>
+<tr><th>Splitting pattern</th><td>t₂g (3) below e_g (2)</td><td>e (2) below t₂ (3): inverted</td><td>d<sub>x²−y²</sub> far above the rest</td></tr>
+<tr><th>Size of Δ</th><td>Δo</td><td>≈ 0.44 Δo (smallest)</td><td>≈ 1.74 Δo (largest)</td></tr>
+<tr><th>Spin</th><td>high or low (d⁴–d⁷)</td><td>almost always high</td><td>low (d⁸ diamagnetic)</td></tr>
+<tr><th>VBT</th><td>d²sp³ or sp³d²</td><td>sp³</td><td>dsp²</td></tr>
+<tr><th>Typical ions</th><td>most</td><td>d¹⁰ (Zn²⁺), halides of 3d metals</td><td>d⁸: Pt²⁺, Pd²⁺, Au³⁺, Ni²⁺ + CN⁻</td></tr>
+<tr><th>Geometric isomers (MA₂B₂ / MA₄B₂)</th><td>yes (cis/trans, fac/mer)</td><td>no</td><td>yes (cis/trans)</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> it depends on where the ligands sit relative to the orbital lobes. On the axes (octahedral) the e_g orbitals are hit head-on; between the axes (tetrahedral) the pattern flips and weakens, with only 4 ligands and none pointing straight at an orbital. In a square, d<sub>x²−y²</sub> points at all four ligands.</p>
+
+<h4>B7. High spin vs low spin</h4>
 <div class="tw"><table><thead><tr><th></th><th>High spin</th><th>Low spin</th></tr></thead><tbody>
-<tr><td>Condition</td><td>Δ &lt; P (weak field, 3d, low charge, tetrahedral)</td><td>Δ &gt; P (strong field, 4d/5d, high charge)</td></tr>
-<tr><td>Unpaired e⁻</td><td>maximum</td><td>minimum</td></tr>
-<tr><td>VBT label</td><td>outer orbital, sp³d²</td><td>inner orbital, d²sp³</td></tr></tbody></table></div>
+<tr><th>Condition</th><td>Δ &lt; P</td><td>Δ &gt; P</td></tr>
+<tr><th>Caused by</th><td>weak-field ligand, low charge, 3d metal, tetrahedral</td><td>strong-field ligand, high charge, 4d/5d metal</td></tr>
+<tr><th>Unpaired e⁻</th><td>maximum</td><td>minimum</td></tr>
+<tr><th>d⁶ example</th><td>[CoF₆]³⁻: t₂g⁴e_g², 4 unpaired</td><td>[Co(NH₃)₆]³⁺: t₂g⁶, 0</td></tr>
+<tr><th>Only possible for</th><td colspan="2">octahedral d⁴, d⁵, d⁶, d⁷</td></tr></tbody></table></div>
+
+<h4>B8. Strong-field vs weak-field ligands</h4>
+<div class="tw"><table><thead><tr><th></th><th>Weak field</th><th>Strong field</th></tr></thead><tbody>
+<tr><th>Examples</th><td>I⁻ &lt; Br⁻ &lt; Cl⁻ &lt; F⁻ &lt; OH⁻ &lt; H₂O</td><td>NH₃ &lt; en &lt; NO₂⁻ &lt; CN⁻ &lt; CO</td></tr>
+<tr><th>π-bonding</th><td>π-donors (halides) shrink Δ</td><td>π-acceptors (CN⁻, CO) widen Δ</td></tr>
+<tr><th>Light absorbed</th><td>lower energy, longer λ</td><td>higher energy, shorter λ</td></tr>
+<tr><th>Result</th><td>high spin, more unpaired e⁻</td><td>low spin, fewer unpaired e⁻</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> not charge. CO is neutral yet strongest. CN⁻ and CO pull electron density back from the metal's t₂g orbitals into their empty π* orbitals, lowering t₂g. Halides push extra density into t₂g, raising it.</p>
+
+<h4>B9. Paramagnetic vs diamagnetic</h4>
+<div class="tw"><table><thead><tr><th></th><th>Paramagnetic</th><th>Diamagnetic</th></tr></thead><tbody>
+<tr><th>Electrons</th><td>≥ 1 unpaired</td><td>all paired</td></tr>
+<tr><th>In a magnetic field</th><td>attracted (appears heavier on a Gouy balance)</td><td>weakly repelled</td></tr>
+<tr><th>μ (spin-only)</th><td>√(n(n+2)) &gt; 0</td><td>0</td></tr>
+<tr><th>Examples</th><td>[CoF₆]³⁻ (4), [NiCl₄]²⁻ (2), [Cu(NH₃)₄]²⁺ (1)</td><td>[Co(NH₃)₆]³⁺, [PtCl₄]²⁻, [Zn(NH₃)₄]²⁺, [Fe(CN)₆]⁴⁻</td></tr></tbody></table></div>
+
+<h4>B10. Δ vs CFSE vs pairing energy</h4>
+<div class="tw"><table><thead><tr><th></th><th>Δ (splitting)</th><th>CFSE</th><th>Pairing energy P</th></tr></thead><tbody>
+<tr><th>What it is</th><td>gap between d sets</td><td>net energy gained by electrons sitting in the split levels</td><td>cost of putting two electrons in one orbital</td></tr>
+<tr><th>Set by</th><td>ligands, metal charge, row, geometry</td><td>Δ and the electron configuration</td><td>the metal ion (electron repulsion)</td></tr>
+<tr><th>Example</th><td>Δo for [Ti(H₂O)₆]³⁺ ≈ 239 kJ/mol</td><td>d⁶ low spin = −2.4Δo; high-spin d⁵ = 0</td><td>decides high vs low spin when compared with Δ</td></tr></tbody></table></div>
+
+<h4>B11. Structural isomers vs stereoisomers</h4>
+<div class="tw"><table><thead><tr><th></th><th>Structural</th><th>Stereoisomers</th></tr></thead><tbody>
+<tr><th>Bonds</th><td>different atoms connected</td><td>same connections, different 3D arrangement</td></tr>
+<tr><th>Kinds</th><td>ionization, hydrate, linkage, coordination</td><td>geometric (cis/trans, fac/mer), optical</td></tr>
+<tr><th>Tell apart by</th><td>different chemical tests (AgCl precipitate, conductivity)</td><td>geometric: different physical properties; optical: only plane-polarized light / chiral partners</td></tr></tbody></table></div>
+
+<h4>B12. The four structural isomer types</h4>
+<div class="tw"><table><thead><tr><th>Type</th><th>What swaps</th><th>Example pair</th></tr></thead><tbody>
+<tr><td>Ionization</td><td>a ligand and a counter-anion</td><td>[Co(NH₃)₅Br]SO₄ / [Co(NH₃)₅SO₄]Br</td></tr>
+<tr><td>Hydrate (solvate)</td><td>H₂O ligand and lattice water</td><td>[Cr(H₂O)₆]Cl₃ / [Cr(H₂O)₅Cl]Cl₂·H₂O</td></tr>
+<tr><td>Linkage</td><td>the donor atom of one ligand</td><td>[Co(NH₃)₅NO₂]²⁺ (nitro, yellow) / [Co(NH₃)₅ONO]²⁺ (nitrito, red)</td></tr>
+<tr><td>Coordination</td><td>ligands between two complex ions</td><td>[Co(NH₃)₆][Cr(CN)₆] / [Cr(NH₃)₆][Co(CN)₆]</td></tr></tbody></table></div>
+
+<h4>B13. Geometric vs optical isomers</h4>
+<div class="tw"><table><thead><tr><th></th><th>Geometric</th><th>Optical (enantiomers)</th></tr></thead><tbody>
+<tr><th>Difference</th><td>which ligands are 90° vs 180° apart</td><td>mirror images that can't be superimposed</td></tr>
+<tr><th>Physical properties</th><td>different (color, solubility, dipole)</td><td>identical, except rotation of plane-polarized light (opposite directions) and reactions with other chiral molecules</td></tr>
+<tr><th>Requirement</th><td>non-equivalent positions (square planar, octahedral)</td><td>no mirror plane</td></tr>
+<tr><th>Example</th><td>cis/trans-[Pt(NH₃)₂Cl₂]; fac/mer-[Co(NH₃)₃Cl₃]</td><td>[Co(en)₃]³⁺; cis-[Co(en)₂Cl₂]⁺</td></tr></tbody></table></div>
+
+<h4>B14. cis vs trans, fac vs mer</h4>
+<div class="tw"><table><thead><tr><th></th><th>cis</th><th>trans</th><th>fac</th><th>mer</th></tr></thead><tbody>
+<tr><th>Applies to</th><td colspan="2">MA₂B₂ (square planar), MA₄B₂ (octahedral)</td><td colspan="2">MA₃B₃ (octahedral)</td></tr>
+<tr><th>Arrangement</th><td>identical ligands 90° apart</td><td>180° apart</td><td>three on one face (all 90°)</td><td>three in a plane through the metal (two are 180°)</td></tr>
+<tr><th>Polarity (for MA₂B₂)</th><td>polar</td><td>nonpolar (dipoles cancel)</td><td colspan="2">fac more polar than mer</td></tr></tbody></table></div>
+
+<h4>B15. Cisplatin vs transplatin</h4>
+<div class="tw"><table><thead><tr><th></th><th>cis-[PtCl₂(NH₃)₂]</th><th>trans-[PtCl₂(NH₃)₂]</th></tr></thead><tbody>
+<tr><th>Cl–Pt–Cl angle</th><td>90°</td><td>180°</td></tr>
+<tr><th>Dipole</th><td>polar</td><td>nonpolar</td></tr>
+<tr><th>Anticancer activity</th><td>yes: binds two adjacent guanines on one DNA strand</td><td>essentially inactive</td></tr></tbody></table></div>
+<p class="why-line"><strong>Why they differ:</strong> after the two Cl⁻ are replaced by water inside the cell, only the cis geometry puts two open sites close enough to grab neighbouring DNA bases and kink the helix.</p>
+
+<h4>B16. Werner's primary vs secondary valence</h4>
+<div class="tw"><table><thead><tr><th></th><th>Primary valence</th><th>Secondary valence</th></tr></thead><tbody>
+<tr><th>Modern name</th><td>oxidation state</td><td>coordination number</td></tr>
+<tr><th>Satisfied by</th><td>ions that dissociate (counter-ions) and anionic ligands</td><td>ligands (neutral or anionic)</td></tr>
+<tr><th>Directional?</th><td>no</td><td>yes: fixed geometry</td></tr>
+<tr><th>CoCl₃·5NH₃</th><td>3</td><td>6</td></tr></tbody></table></div>
+
+<h3 id="cmp-pairs" tabindex="-1">C. Complex vs complex: worked comparisons</h3>
+<details open><summary>[Fe(H₂O)₆]²⁺ vs [Fe(CN)₆]⁴⁻: same metal, different ligand</summary>
+<p>Both Fe²⁺, d⁶, octahedral. H₂O is weak field → high spin t₂g⁴e_g², 4 unpaired, paramagnetic, sp³d² (outer), CFSE −0.4Δo. CN⁻ is strong field → low spin t₂g⁶, 0 unpaired, diamagnetic, d²sp³ (inner), CFSE −2.4Δo. The cyanide complex absorbs higher-energy light. <strong>Cause:</strong> ligand field strength alone.</p></details>
+<details><summary>[Co(NH₃)₆]²⁺ vs [Co(NH₃)₆]³⁺: same ligand, different charge</summary>
+<p>Co²⁺ d⁷ high spin (t₂g⁵e_g², 3 unpaired), outer sp³d², and it swaps ligands quickly. Co³⁺ d⁶ low spin (t₂g⁶, 0 unpaired), inner d²sp³, very inert. <strong>Cause:</strong> the 3+ ion pulls NH₃ closer, raising Δo above the pairing energy. Its d⁶ low-spin configuration also has the maximum CFSE.</p></details>
+<details><summary>[NiCl₄]²⁻ vs [Ni(CN)₄]²⁻ vs [PtCl₄]²⁻: three d⁸ CN-4 complexes</summary>
+<p>[NiCl₄]²⁻: weak Cl⁻ + 3d → tetrahedral, sp³, 2 unpaired. [Ni(CN)₄]²⁻: strong CN⁻ → square planar, dsp², 0 unpaired. [PtCl₄]²⁻: weak Cl⁻ but a 5d metal → Δ so large it's still square planar and diamagnetic. <strong>Cause:</strong> for d⁸, square planar wins whenever Δ is large enough to leave d<sub>x²−y²</sub> empty, whether the large Δ comes from the ligand or from the metal's row.</p></details>
+<details><summary>[Cr(H₂O)₆]³⁺ (violet) vs [Cr(NH₃)₆]³⁺ (yellow)</summary>
+<p>Both d³, both 3 unpaired (spin state can't change for d³), both d²sp³. NH₃ is higher in the series → larger Δo → absorbs violet light → appears yellow. The aqua complex has a smaller Δo, absorbs yellow-green, and appears violet. <strong>Cause:</strong> ligand strength changes the color but not the magnetism here.</p></details>
+<details><summary>[Zn(H₂O)₆]²⁺ vs [Cu(H₂O)₆]²⁺</summary>
+<p>Zn²⁺ is d¹⁰: no empty d orbital to jump into → colorless, diamagnetic. Cu²⁺ is d⁹: one e_g vacancy → absorbs orange-red → blue, 1 unpaired, Jahn–Teller distorted. <strong>Cause:</strong> a d–d transition needs a partly filled d set.</p></details>
+<details><summary>[Co(NH₃)₅Cl]Cl₂ vs [Co(NH₃)₅Br]Cl₂ vs [Co(NH₃)₅Cl]Br₂</summary>
+<p>All Co³⁺ low spin, 3 ions each in water. With AgNO₃: the first gives 2 AgCl; the second gives 2 AgCl (Br is bonded to Co); the third gives 2 AgBr and no AgCl. <strong>Cause:</strong> only ions outside the brackets are free in solution.</p></details>
+
+<h3 id="cmp-tool" tabindex="-1">D. Compare any two complexes</h3>
+<p>Pick two complexes. The table highlights every property that differs and explains the cause.</p>
+<div class="row"><label>Complex 1 <select id="cmpA"></select></label><label>Complex 2 <select id="cmpB"></select></label></div>
+<div id="cmpOut" aria-live="polite"></div>
+
+<h3 id="cmp-write" tabindex="-1">E. Compare-and-explain practice (exam-style)</h3>
+<p class="vb-key">Write your answer (3–5 sentences) before opening the model answer. A full-credit answer states the difference, gives the cause, and uses an example.</p>
+<div id="cmpWrite"></div>
+
 <h2 id="s-traps">Exam traps to watch</h2>
 <div class="card"><ol>
 <li>Multiplying E° by coefficients. Don't.</li>
@@ -1909,6 +2160,65 @@ document.addEventListener('keydown',e=>{if(!$('#practice').classList.contains('a
 /* practice sub-tabs */
 function pv(v){document.querySelectorAll('[data-pv]').forEach(x=>x.hidden=x.dataset.pv!==v);document.querySelectorAll('[data-pvb]').forEach(b=>b.setAttribute('aria-selected',b.dataset.pvb===v));store.set('pv',v)}
 window.__T={ELQ,CXG,CXB,combine,HR,calcEval};document.querySelectorAll('[data-pvb]').forEach(b=>b.onclick=()=>pv(b.dataset.pvb));pv(store.get('pv','elq'));
+
+
+/* ================= COMPARATIVE ANALYSIS: tool + prompts ================= */
+{const list=TPL.filter(okT).map(t=>({t,A:analyze(t,{ionOnly:true})}));const seen=new Set();const L=list.filter(x=>{if(seen.has(x.A.ion))return false;seen.add(x.A.ion);return true});
+ const opt=L.map((x,i)=>`<option value="${i}">${x.A.ion}</option>`).join('');$('#cmpA').innerHTML=opt;$('#cmpB').innerHTML=opt;
+ const fi=s=>L.findIndex(x=>x.A.ion.startsWith(s));$('#cmpA').value=Math.max(0,fi('[Fe(H₂O)₆]²'));$('#cmpB').value=Math.max(0,fi('[Fe(CN)₆]⁴'));
+ const cfse=A=>{if(A.geo!=='octahedral'&&A.geo!=='tetrahedral')return '—';const dn=A.dn;let t2,eg;const hund=()=>{const o=[0,0,0,0,0];let l=dn;for(let i=0;i<5&&l;i++){o[i]++;l--}for(let i=0;i<5&&l;i++){o[i]++;l--}return o};
+  if(A.geo==='octahedral'){if(A.strong&&dn>=4&&dn<=7){t2=Math.min(dn,6);eg=dn-t2}else{const o=hund();t2=o[0]+o[1]+o[2];eg=o[3]+o[4]}return `${(-0.4*t2+0.6*eg).toFixed(1).replace('-','−')} Δo (t₂g${SUPD(t2)}e_g${SUPD(eg)})`}
+  const o=hund();const e=o[0]+o[1],t=o[2]+o[3]+o[4];return `${(-0.6*e+0.4*t).toFixed(1).replace('-','−')} Δt (e${SUPD(e)}t₂${SUPD(t)})`};
+ const spin=A=>A.geo==='octahedral'&&A.dn>=4&&A.dn<=7?(A.strong?'low spin':'high spin'):A.geo==='tetrahedral'?'high spin':'— (no choice)';
+ const rows=A=>({'Name':A.cname,'Metal ion':`${A.M}${A.ox>0?(A.ox>1?SUPD(A.ox):'')+'⁺':'(0)'}`,'d-count':'d'+SUPD(A.dn),'Ligands':A.ligs.map(([k,c])=>`${c} ${LIG[k].f}`).join(', '),'Field strength':A.geo==='octahedral'?(A.strong?'strong':'weak'):A.heavy?'strong (4d/5d)':'—','Coordination number':A.CN,'Geometry':A.geo,'Spin state':spin(A),'Unpaired e⁻':A.unp,'Magnetism':A.unp?'paramagnetic':'diamagnetic','μ (BM)':Math.sqrt(A.unp*(A.unp+2)).toFixed(2),'VBT hybridization':A.hyb+(A.hyb==='d²sp³'?' (inner)':A.hyb==='sp³d²'?' (outer)':''),'CFSE (no pairing)':cfse(A),'Charge':A.ch>0?'+'+A.ch:A.ch});
+ function why(A,B){const s=[];
+  if(A.M===B.M&&A.ox===B.ox&&A.CN===B.CN&&A.strong!==B.strong&&A.unp!==B.unp)s.push(`Same metal ion (${A.M}, d${SUPD(A.dn)}) and coordination number, so the difference comes from <strong>ligand field strength</strong>: ${A.strong?A.ion:B.ion} has the stronger field, so Δ exceeds the pairing energy and electrons pair in the lower orbitals (fewer unpaired, inner-orbital), while ${A.strong?B.ion:A.ion} stays high spin.`);
+  if(A.M===B.M&&A.ox!==B.ox)s.push(`Same metal, different oxidation state (+${A.ox} vs +${B.ox}). This changes the d-count (d${SUPD(A.dn)} vs d${SUPD(B.dn)}), and the higher charge pulls ligands closer, which increases Δ.`);
+  if(A.CN!==B.CN||A.geo!==B.geo)s.push(`Different geometry (${A.geo} vs ${B.geo}). The ligands sit in different places relative to the d lobes, so the splitting pattern and size change (Δ: square planar ≈ 1.74Δo &gt; octahedral &gt; tetrahedral ≈ 0.44Δo), along with the hybridization (${A.hyb} vs ${B.hyb}).`);
+  if(A.dn===B.dn&&A.M!==B.M&&A.geo===B.geo&&A.unp!==B.unp)s.push(`Same d-count (d${SUPD(A.dn)}) but different metals: ${A.heavy||B.heavy?'a 4d/5d metal has a much larger Δ, which favors pairing.':'the field strength each ligand set produces differs.'}`);
+  if(A.dn===B.dn&&A.unp===B.unp&&A.geo===B.geo&&A.geo==='octahedral'&&(A.dn<=3||A.dn>=8))s.push(`For d${SUPD(A.dn)} octahedral complexes, high and low spin give the same filling, so the magnetism matches even if the ligands differ. Ligand strength would still change Δ and therefore the color.`);
+  if(A.dn===10||B.dn===10)s.push(`A d¹⁰ ion has no partly filled d set: no d–d absorption (colorless) and no unpaired electrons.`);
+  if(!s.length)s.push(`They differ in several ways at once (metal, d-count and ligands). Compare one variable at a time: start with the d-count, then the field strength, then the geometry.`);
+  return s}
+ function run(){const A=L[+$('#cmpA').value].A,B=L[+$('#cmpB').value].A;const ra=rows(A),rb=rows(B);
+  $('#cmpOut').innerHTML=`<div class="tw"><table><thead><tr><th>Property</th><th>${A.ion}</th><th>${B.ion}</th></tr></thead><tbody>${Object.keys(ra).map(k=>`<tr${String(ra[k])!==String(rb[k])?' class="diff"':''}><th>${k}</th><td>${ra[k]}</td><td>${rb[k]}</td></tr>`).join('')}</tbody></table></div><p class="vb-key">Highlighted rows (◆) differ.</p><div class="why"><div class="lbl">Why they differ</div>${why(A,B).map(x=>`<p>${x}</p>`).join('')}</div>`}
+ $('#cmpA').onchange=$('#cmpB').onchange=run;run();}
+const CMPW=[
+['Distinguish a galvanic cell from an electrolytic cell. Include energy conversion, the signs of the electrodes, and the sign of ΔG.','A galvanic cell turns the free energy of a spontaneous redox reaction (ΔG < 0, E > 0) into electrical work; its anode is negative because oxidation leaves electrons there. An electrolytic cell uses an external power supply to drive a non-spontaneous reaction (ΔG > 0), and the supply makes the anode positive. In both, oxidation happens at the anode and reduction at the cathode. Example: the Zn–Cu Daniell cell is galvanic, and copper refining is electrolytic.'],
+['Explain why [Fe(CN)₆]⁴⁻ is diamagnetic while [Fe(H₂O)₆]²⁺ is paramagnetic, although both contain Fe²⁺.','Both are octahedral d⁶. CN⁻ is a strong-field (π-acceptor) ligand, so Δo is larger than the pairing energy and all six electrons pair in t₂g (t₂g⁶, 0 unpaired; d²sp³ inner orbital). H₂O is weak field, so promotion to e_g costs less than pairing: t₂g⁴e_g², 4 unpaired (sp³d² outer orbital). The only variable is the ligand, so the difference is entirely due to field strength.'],
+['Why is [NiCl₄]²⁻ tetrahedral and paramagnetic while [PtCl₄]²⁻ is square planar and diamagnetic? Both have d⁸ metal ions and chloride ligands.','Same ligand and d-count, so the cause is the metal. Ni is a 3d metal; with weak-field Cl⁻, Δ is small, nothing forces pairing, and the tetrahedral (sp³) shape minimizes ligand crowding, leaving 2 unpaired electrons. Pt is a 5d metal; its larger, more diffuse 5d orbitals give a much larger Δ, so emptying the high d<sub>x²−y²</sub> orbital pays off: square planar, dsp², all paired.'],
+['Compare E° and E for a cell. When are they equal, and what happens to each as the cell runs?','E° is the cell potential when all species are in their standard states; it’s a constant found from the E° table. E is the actual potential at the present concentrations, given by the Nernst equation E = E° − (RT/nF) ln Q. They are equal only when Q = 1. As the cell runs, Q rises, so E falls while E° stays fixed; E reaches 0 when Q = K (equilibrium).'],
+['Distinguish geometric isomers from optical isomers, with one example of each.','Geometric isomers differ in the relative positions of ligands (90° vs 180°). They have different physical properties: cis- and trans-[Pt(NH₃)₂Cl₂] differ in polarity and in biological activity. Optical isomers are non-superimposable mirror images with no internal mirror plane. They have identical physical properties except that they rotate plane-polarized light in opposite directions: Δ- and Λ-[Co(en)₃]³⁺.'],
+['Why does Ag(NH₃)₂⁺ have a lower reduction potential (+0.37 V) than Ag⁺ (+0.80 V)?','Complexation stabilizes silver(I): Kf ≈ 1.7 × 10⁷ means Ag(NH₃)₂⁺ is lower in free energy than Ag⁺ + 2NH₃. Reducing the complex to Ag metal therefore gives back less free energy, and since E° = −ΔG°/nF, a smaller drive means a lower E°. Quantitatively, E° = 0.80 + 0.0592 log Kd = 0.37 V.'],
+['Compare valence bond theory and crystal field theory. What does each explain, and where does each fail?','VBT treats metal–ligand bonds as covalent (ligand lone pairs into empty hybrid orbitals) and predicts geometry from the hybridization (sp³, dsp², d²sp³, sp³d²). It can’t explain color or why ligands differ in strength. CFT treats ligands as point charges that split the d orbitals by Δ; it explains color, magnetism, high vs low spin and CFSE trends, but ignores covalency, so it can’t explain why neutral CO is a stronger-field ligand than I⁻.'],
+['Explain why galvanized (zinc-coated) iron is still protected when scratched, but tin-plated iron rusts faster than bare iron once scratched.','At a scratch, two metals touch the same moist electrolyte and form a galvanic cell. Zn (E° = −0.76 V) is below Fe (−0.44 V), so zinc becomes the anode and is oxidized instead of iron. Sn (−0.14 V) is above Fe, so iron becomes the anode and corrodes even faster than it would alone.'],
+['Why does electrolysis of molten NaCl give sodium metal while electrolysis of aqueous NaCl gives hydrogen gas at the cathode?','In the melt, Na⁺ is the only species that can be reduced. In water, H₂O can also be reduced (2H₂O + 2e⁻ → H₂ + 2OH⁻, −0.83 V), and that is far easier than reducing Na⁺ (−2.71 V). The cathode reaction with the less negative potential wins, so H₂ forms and Na⁺ remains in solution.'],
+['[Co(NH₃)₆]³⁺ is low spin but [CoF₆]³⁻ is high spin. Compare their configurations, magnetism and VBT hybridization, and explain the cause.','Both contain Co³⁺, d⁶, octahedral. NH₃ (moderately strong, and Co³⁺ has a high charge) gives Δo > P: t₂g⁶, 0 unpaired, diamagnetic, d²sp³ inner orbital. F⁻ is weak field: Δo < P, t₂g⁴e_g², 4 unpaired, paramagnetic, sp³d² outer orbital. The metal and charge are the same, so the ligand is the only cause.'],
+['Compare an ordinary galvanic cell with a concentration cell. Where does each get its voltage?','An ordinary cell has two different couples, so E° ≠ 0 and the voltage mainly reflects the difference in how strongly each species holds electrons. A concentration cell has the same couple on both sides, so E° = 0; its voltage comes only from the concentration difference, E = (0.0592/n) log(c<sub>conc</sub>/c<sub>dil</sub>). The dilute side is the anode, and the cell runs until the concentrations are equal.'],
+['Distinguish ionization isomers from linkage isomers, and give a test that tells a pair of ionization isomers apart.','Ionization isomers swap a ligand with a counter-ion: [Co(NH₃)₅Br]SO₄ vs [Co(NH₃)₅SO₄]Br. Linkage isomers keep the same ions but bind one ambidentate ligand through a different atom: nitro (N) vs nitrito (O). Test for ionization isomers: add BaCl₂ (white BaSO₄ forms only with free sulfate) or AgNO₃ (pale-yellow AgBr forms only with free bromide).']];
+$('#cmpWrite').innerHTML=CMPW.map(([q,a],i)=>`<div class="card"><p><strong>${i+1}.</strong> ${q}</p><label class="sr" for="cw${i}">Your answer</label><textarea id="cw${i}" rows="3" style="width:100%;font:inherit;padding:.5rem;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)" placeholder="Write your comparison here (saved in this browser)…"></textarea><details><summary>Model answer</summary><p>${a}</p><p class="vb-key">Check: did you state the difference, give the cause, and cite an example?</p></details></div>`).join('');
+CMPW.forEach((_,i)=>{const t=document.getElementById('cw'+i);t.value=store.get('cw'+i,'');t.oninput=()=>store.set('cw'+i,t.value)});
+
+Q.push(
+{s:"Comparisons",t:"mc",q:"Which statement is true for BOTH galvanic and electrolytic cells?",o:["The anode is negative","Oxidation occurs at the anode","ΔG < 0","A salt bridge is required"],a:1,e:"An Ox, Red Cat always; the signs and ΔG differ."},
+{s:"Comparisons",t:"mc",q:"Compared with a galvanic cell, the cathode of an electrolytic cell is…",o:["the site of oxidation","positive","negative","where anions migrate"],a:2,e:"The power supply pushes electrons onto it."},
+{s:"Comparisons",t:"mc",q:"Doubling all coefficients of a cell reaction…",o:["doubles E° and ΔG°","doubles ΔG° but leaves E° unchanged","doubles E° but leaves ΔG° unchanged","changes neither"],a:1,e:"ΔG° is extensive; E° is intensive (and K is squared)."},
+{s:"Comparisons",t:"mc",q:"E = E° exactly when…",o:["Q = 0","Q = 1","Q = K","T = 0 K"],a:1,e:"log 1 = 0."},
+{s:"Comparisons",t:"mc",q:"Unlike an ordinary galvanic cell, a concentration cell has…",o:["E° = 0","no anode","no salt bridge","n = 0"],a:0,e:"Same couple on both sides."},
+{s:"Comparisons",t:"mc",q:"Why does scratched tin-plated iron rust faster than bare iron? (E°: Sn²⁺/Sn −0.14 V; Fe²⁺/Fe −0.44 V)",o:["Tin catalyzes oxygen reduction only","Iron becomes the anode of a Sn–Fe galvanic cell","Tin dissolves first","Tin makes the water acidic"],a:1,e:"Fe has the lower E°, so it is oxidized."},
+{s:"Comparisons",t:"mc",q:"A ligand differs from a counter-ion in that a ligand…",o:["is always negative","is bonded directly to the metal by a coordinate bond","dissociates in water","does not affect color"],a:1,e:"Counter-ions sit outside the coordination sphere."},
+{s:"Comparisons",t:"mc",q:"Coordination number and oxidation number are equal in…",o:["[Ag(NH₃)₂]⁺","[Co(NH₃)₆]³⁺","[PtCl₄]²⁻","none of these"],a:3,e:"Ag: CN 2, ox +1; Co: 6 vs +3; Pt: 4 vs +2."},
+{s:"Comparisons",t:"mc",q:"Compared with outer-orbital complexes, inner-orbital complexes are generally…",o:["high spin and labile","low spin with stronger bonds","tetrahedral","colorless"],a:1,e:"(n−1)d hybrids, paired electrons."},
+{s:"Comparisons",t:"mc",q:"Which is the correct ordering of splitting energies for the same metal and ligand?",o:["Δt > Δo > Δsp","Δsp > Δo > Δt","Δo > Δsp > Δt","Δo = Δt = Δsp"],a:1,e:"≈1.74Δo > Δo > ≈0.44Δo."},
+{s:"Comparisons",t:"mc",q:"[NiCl₄]²⁻ and [PtCl₄]²⁻ differ in geometry mainly because…",o:["Pt has a different d-count","Pt is a 5d metal with much larger Δ","Cl⁻ binds differently to Pt","Ni²⁺ has a higher charge"],a:1,e:"Both d⁸ with the same ligand; the row of the metal decides."},
+{s:"Comparisons",t:"mc",q:"[Cr(H₂O)₆]³⁺ and [Cr(NH₃)₆]³⁺ have different colors but the same number of unpaired electrons because…",o:["both are tetrahedral","d³ fills t₂g singly whatever the field strength","NH₃ and H₂O have the same field strength","Cr³⁺ is d⁶"],a:1,e:"Δ changes the color; d³ has no spin choice."},
+{s:"Comparisons",t:"mc",q:"Which property is DIFFERENT for a pair of enantiomers?",o:["Melting point","Color","Direction they rotate plane-polarized light","Formula"],a:2,e:"Geometric isomers differ in many properties; enantiomers only in chiral interactions."},
+{s:"Comparisons",t:"mc",q:"Which test distinguishes [Co(NH₃)₅Br]SO₄ from [Co(NH₃)₅SO₄]Br?",o:["Measuring the color only","Adding BaCl₂: only the first gives white BaSO₄","Counting unpaired electrons","Measuring the coordination number"],a:1,e:"Only free (outside) sulfate precipitates."},
+{s:"Comparisons",t:"mc",q:"Compared with VBT, crystal field theory can additionally explain…",o:["geometry","the color of complexes","hybridization","the existence of coordinate bonds"],a:1,e:"d–d transitions across Δ."},
+{s:"Comparisons",t:"mc",q:"Compared with a primary battery, a secondary battery…",o:["has no anode","can be recharged because its products stay on the electrodes","produces no voltage","is a fuel cell"],a:1,e:"e.g. PbSO₄ on both plates of a lead storage battery."},
+{s:"Comparisons",t:"mc",q:"Molten vs aqueous NaCl electrolysis: which product changes?",o:["Anode product only","Cathode product (Na vs H₂)","Neither","Both always change"],a:1,e:"Water is reduced in preference to Na⁺. (The anode product can also change in dilute solution.)"},
+{s:"Comparisons",t:"mc",q:"Ag(NH₃)₂⁺ is a weaker oxidizing agent than Ag⁺ because…",o:["NH₃ is oxidized","complexation stabilizes Ag(I), lowering E°","NH₃ adds electrons to Ag⁺","it has more electrons"],a:1,e:"E° drops from 0.80 to 0.37 V."}
+);
 
 /* quiz engine */
 const secs=[...new Set(Q.map(q=>q.s))];
