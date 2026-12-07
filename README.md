@@ -12,4 +12,6 @@ Interactive study site for the Chem 18 (UP Manila) final exam.
 - **Quiz**: 261 items with filters, retry-missed and a timed mock exam.
 - **Data panel** (open from any tab): interactive periodic table with ion configurations, an E° table of 50 half-reactions, constants, ligand data and naming roots.
 
+Every quiz answer comes with numbered reasoning steps, a note on why each wrong choice is wrong, and a "Review" link to the matching Learn section.
+
 Source: "Problem Set: Electrochemistry and Coordination Compounds" and the UVLe Coordination Chemistry quiz.
