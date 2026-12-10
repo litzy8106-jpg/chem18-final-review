@@ -1,17 +1,39 @@
-# Chem 18 Final Review: Electrochemistry & Coordination Compounds
+# Chem 18 Finals: Complete Review
 
-Interactive study site for the Chem 18 (UP Manila) final exam.
+Interactive study site for the Chem 18 (UP Manila) final exam. It covers all nine units in one place:
 
-- **Learn**: 23 sections (Section 23 is the comparative analysis: 34 side-by-side comparisons, a compare-any-two-complexes tool and 12 compare-and-explain prompts) plus exam traps and an FAQ, each written as What → How → Why, with notes linking each topic to earlier chemistry and biology. Every problem-set item is worked out, plus the concepts from the UVLe coordination quiz.
-- **Remember**: mnemonics, diagrams, a cell builder, Nernst and Faraday calculators, a d-orbital filler, a VBT orbital-box builder, 62 flashcards and a cheat sheet.
+1. Chemical kinetics
+2. Nuclear chemistry
+3. Chemical thermodynamics
+4. Chemical equilibrium
+5. Ionic equilibria (acids, bases, salts, buffers)
+6. Acid–base titration
+7. Solubility and complex-ion equilibria
+8. Electrochemistry
+9. Coordination compounds
+
+## What's inside
+
+- **Learn**: a course concept map, then a unit switcher. Each unit opens with its big picture, key equations and a data-drawn figure: rate curves, energy profile, Maxwell–Boltzmann, band of stability, binding-energy curve, decay curve, ΔH/ΔS quadrants, Q vs K, the pH scale and computed titration curves. After that come What → How → Why lessons with "Picture it" and "Connect it" notes, worked examples, check-yourself questions and side-by-side comparison tables. The ionic unit ends with a full solving strategy for any acid–base, titration or solubility question. The last section collects the 4th DepEx lessons, exam traps, the Column I vs II method and an FAQ.
+- **Remember**:
+  - mnemonics for every unit
+  - a 193-card flashcard deck you can filter by unit
+  - a whole-course formula sheet
+  - the electrochemistry and coordination labs (cell builder, Nernst and Faraday calculators, d-orbital filler, VBT builder)
 - **Practice**:
-  - *4th DepEx*: the actual Chem 18 4th departmental exam (8 compare-the-quantities items, 12 MCQ, 3 problems), interactive, with explanations, discrepancy notes and unlimited A/B/C/D comparison practice.
-  - *Electrochemistry Quiz Builder*: randomized quizzes on six problem types (E°, ranking oxidizing/reducing agents, favorability, ΔG°/K at any temperature, Nernst E/Q, electrolysis) with easy/challenging half-reactions, unit choices, fill-in or multiple choice, solution setups, a printable worksheet with answer key, presentation mode, a calculator and a reduction-potential handout.
-  - *Coordination MCQ*: five-option exam questions from a 55-item bank plus 9 question generators, one at a time or as a full exam page with an answer key.
-  - 21 unlimited problem types with worked solutions, and 12 exam-style multi-part problems.
-- **Quiz**: 261 items with filters, retry-missed and a timed mock exam.
-- **Data panel** (open from any tab): interactive periodic table with ion configurations, an E° table of 50 half-reactions, constants, ligand data and naming roots.
+  - *Problem bank*: 147 worked, exam-style problems (problem-set items, handout examples, lecture-slide problems, mock-exam look-alikes, new kinetics and nuclear problems). Each has answer checking, a plan and a full solution.
+  - *Unlimited problems*: 60 randomized problem types across all nine units, each with a step-by-step solution.
+  - The 4th DepEx, the Electrochemistry Quiz Builder, Coordination MCQ and multi-part problems.
+- **Quiz**: 838 items, filterable by unit, section and format. It has progress tracking per unit, a 50-item timed finals mock stratified across units, a 25-item unit mock and retry-missed. Answers show how to get them, and most show why each wrong choice is wrong. Each answer links back to its lesson.
+- **Data panel** (open from any tab):
+  - interactive periodic table
+  - E° table
+  - Ka/Kb and indicator ranges
+  - Ksp/Kf
+  - ΔH°f, ΔG°f and S° data
+  - nuclear masses and half-lives
+  - constants
 
-Every quiz answer comes with numbered reasoning steps, a note on why each wrong choice is wrong, and a "Review" link to the matching Learn section.
+Tabulated constants differ slightly between textbooks. On the exam, use the values your instructor gives.
 
-Source: "Problem Set: Electrochemistry and Coordination Compounds" and the UVLe Coordination Chemistry quiz.
+Sources: Chem 18 problem sets and handouts (thermodynamics, chemical equilibrium, ionic equilibria, electrochemistry and coordination compounds), the UVLe coordination quiz, the 4th DepEx, and the earlier Energy & Equilibrium and Ionic Equilibria review sites.
