@@ -21,10 +21,10 @@ Interactive study site for the Chem 18 (UP Manila) final exam. It covers all nin
   - a whole-course formula sheet
   - the electrochemistry and coordination labs (cell builder, Nernst and Faraday calculators, d-orbital filler, VBT builder)
 - **Practice**:
-  - *Problem bank*: 147 worked, exam-style problems (problem-set items, handout examples, lecture-slide problems, mock-exam look-alikes, new kinetics and nuclear problems). Each has answer checking, a plan and a full solution.
+  - *Problem bank*: 151 worked, exam-style problems (Problem Set 4 solutions, problem-set items, handout examples, lecture-slide problems, mock-exam look-alikes, new kinetics and nuclear problems). Each has answer checking, a plan and a full solution.
   - *Unlimited problems*: 60 randomized problem types across all nine units, each with a step-by-step solution.
   - The 4th DepEx, the Electrochemistry Quiz Builder, Coordination MCQ and multi-part problems.
-- **Quiz**: 838 items, filterable by unit, section and format. It has progress tracking per unit, a 50-item timed finals mock stratified across units, a 25-item unit mock and retry-missed. Answers show how to get them, and most show why each wrong choice is wrong. Each answer links back to its lesson.
+- **Quiz**: 853 items (including Problem Set 4 Parts I–II), filterable by unit, section and format. It has progress tracking per unit, a 50-item timed finals mock stratified across units, a 25-item unit mock and retry-missed. Answers show how to get them, and most show why each wrong choice is wrong. Each answer links back to its lesson.
 - **Data panel** (open from any tab):
   - interactive periodic table
   - E° table
